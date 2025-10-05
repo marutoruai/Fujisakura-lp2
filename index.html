@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>富士桜 | 技を磨く、所作が冴える。本格空手着</title>
+    <meta name="description" content="日本の繊維技術と武の設計思想を融合した、本格空手着「富士桜」。型は美しく、組手はしなやかに。あなたの稽古を次の次元へ。">
+    <meta name="theme-color" content="#0B1C2C">
+
+    <!-- Preload LCP Image -->
+    <link rel="preload" href="assets/images/hero_main.jpg" as="image" fetchpriority="high">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Favicon and Manifest -->
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+    <link rel="manifest" href="site.webmanifest">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://fujizakura-karate.example.com/">
+    <meta property="og:title" content="富士桜 | 技を磨く、所作が冴える。本格空手着">
+    <meta property="og:description" content="日本の繊維技術と武の設計思想を融合。型は美しく、組手はしなやかに。">
+    <meta property="og:image" content="https://fujizakura-karate.example.com/assets/images/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://fujizakura-karate.example.com/">
+    <meta property="twitter:title" content="富士桜 | 技を磨く、所作が冴える。本格空手着">
+    <meta property="twitter:description" content="日本の繊維技術と武の設計思想を融合。型は美しく、組手はしなやかに。">
+    <meta property="twitter:image" content="https://fujizakura-karate.example.com/assets/images/og-image.jpg">
+
+    <!-- JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Brand",
+          "name": "富士桜",
+          "alternateName": "Fujizakura",
+          "logo": "https://fujizakura-karate.example.com/assets/images/logo.svg",
+          "slogan": "技を磨く、所作が冴える。"
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [{
+            "@type": "ListItem",
+            "position": 1,
+            "name": "ホーム",
+            "item": "https://fujizakura-karate.example.com/"
+          }]
+        },
+        {
+          "@type": "Product",
+          "name": "桜一（さくらいち）",
+          "image": "https://fujizakura-karate.example.com/assets/images/product-sakuaraichi.jpg",
+          "description": "型向けに設計された、白さが際立つ軽量空手着。美しいシルエットで技のキレを演出します。",
+          "sku": "FZ-SK01",
+          "brand": { "@type": "Brand", "name": "富士桜" },
+          "offers": {
+            "@type": "Offer",
+            "url": "https://fujizakura-karate.example.com/#products",
+            "priceCurrency": "JPY",
+            "price": "18000",
+            "availability": "https://schema.org/InStock",
+            "itemCondition": "https://schema.org/NewCondition"
+          },
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "88"
+          }
+        },
+        {
+          "@type": "Product",
+          "name": "富士（ふじ）黒帯",
+          "image": "https://fujizakura-karate.example.com/assets/images/product_obi.jpg",
+          "description": "使い込むほどに味わいを増す、特厚の綿100%黒帯。あなたの厳しい稽古の歴史を、その一本に刻み込みます。",
+          "sku": "FZ-OBI01",
+          "brand": { "@type": "Brand", "name": "富士桜" },
+          "offers": {
+            "@type": "Offer",
+            "url": "https://fujizakura-karate.example.com/#products",
+            "priceCurrency": "JPY",
+            "price": "8800",
+            "availability": "https://schema.org/InStock",
+            "itemCondition": "https://schema.org/NewCondition"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "「型向け」と「組手向け」の違いは何ですか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "「桜一（型向け）」は、技が美しく見えるよう、音鳴りの良い少し硬めの生地で、シルエットが綺麗に出るように設計されています。「嵐山（組手向け）」は、動きやすさを重視し、軽量で強度が高く、汗をかいても肌離れが良い生地を採用しています。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "生地は透けますか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "高密度に織られた生地を使用しているため、一般的な空手着と同等かそれ以上に透けにくくなっています。ただし、汗を大量にかいた場合や、下に濃い色の衣類を着用した場合はその限りではありません。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "洗濯後の縮みはどのくらいですか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "防縮加工を施しておりますが、綿製品の特性上、洗濯により2%〜3%程度の縮みが生じます。これは縦方向（着丈・袖丈・ズボン丈）に顕著に現れます。乾燥機の使用は大幅な縮みの原因となりますのでお避けください。詳細はサイズ表とケア方法のセクションをご確認ください。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "サイズ交換は可能ですか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "はい、未使用（試着のみ）で、商品到着後7日以内にご連絡いただければ、初回のサイズ交換は無料で行っております。ただし、返送時の送料はお客様にご負担いただいております。"
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "刺繍を入れることはできますか？",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "現在、オンラインストアでは刺繍サービスは準備中です。将来的に対応を予定しておりますので、今しばらくお待ちください。"
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Super Navigation -->
+    <header class="super-nav" id="super-nav">
+        <div class="container super-nav__container">
+            <a href="#" class="super-nav__logo" aria-label="富士桜 ホーム">
+                <img src="assets/images/logo.jpg" alt="富士桜 ロゴ" width="60" height="60">
+            </a>
+            <nav class="super-nav__menu">
+                <a href="#features" class="super-nav__link">こだわり</a>
+                <a href="#products" class="super-nav__link">製品</a>
+                
+                <a href="#size" class="super-nav__link">サイズ</a>
+                <a href="#faq" class="super-nav__link">FAQ</a>
+            </nav>
+            <a href="#products" class="button button--primary super-nav__cta">今すぐ購入</a>
+            <button class="super-nav__mobile-toggle" aria-label="メニューを開く" aria-controls="super-nav-menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- (1) Hero Section -->
+        <section class="hero" id="hero">
+            <div class="hero__image-wrapper">
+                <img src="assets/images/hero_main.jpg" alt="道場の木床と障子を背景に、富士桜の空手着を着用した選手が正面を向いて直立している。袖と裾のエッジが際立つライティング。" class="hero__image" fetchpriority="high">
+            </div>
+            <div class="hero__overlay"></div>
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <h1 class="hero__title">技を磨く、所作が冴える。<br>富士桜の空手着。</h1>
+                    <p class="hero__subtitle">日本の繊維技術 × 武の設計。型は美しく、組手はしなやかに。</p>
+                    <div class="hero__usp">
+                        <div class="usp-badge">日本設計</div>
+                        <div class="usp-badge">軽量高強度織</div>
+                        <div class="usp-badge">洗濯後の収縮抑制</div>
+                    </div>
+                    <div class="hero__cta">
+                        <a href="#products" class="button button--primary button--large">製品を見る</a>
+                        <a href="#size" class="button button--secondary button--large">サイズを選ぶ</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+
+        <!-- (4) Features Section -->
+        <section class="features" id="features">
+            <div class="container">
+                <h2 class="section-title">一着に込めた、日本の技術と心</h2>
+                <div class="feature-item">
+                    <div class="feature-item__image-wrapper">
+                        <img src="assets/images/detail_weave.jpg" alt="高密度に織られた富士桜の生地のマクロ撮影" loading="lazy" width="500" height="350">
+                    </div>
+                    <div class="feature-item__content">
+                        <h3 class="feature-item__title">白の美学を宿す、高密度生地</h3>
+                        <p>摩耗に強く、肌離れの良い速乾性を持つ特殊な織りを採用。裏地の滑らかな肌触りは、長時間の稽古でも快適を持続させます。肩、股、袖口など、力がかかる部分は徹底的に補強済みです。</p>
+                    </div>
+                </div>
+                <div class="feature-item feature-item--reverse">
+                    <div class="feature-item__image-wrapper">
+                        <img src="assets/images/feature_pattern.jpg" alt="動きやすさを追求した空手着のパターン設計図" loading="lazy" width="500" height="350">
+                    </div>
+                    <div class="feature-item__content">
+                        <h3 class="feature-item__title">動きを妨げない、武の設計</h3>
+                        <p>突きや蹴りの動作を解析し、袖や股の可動域を最大限に確保。布の引っ掛かりを低減する独自のパターンが、技の精度を高めます。幅広の帯もしっかりと締まり、稽古中の着崩れを防ぎます。</p>
+                    </div>
+                </div>
+                 <div class="feature-item">
+                    <div class="feature-item__image-wrapper">
+                         <img src="assets/images/feature_inspection.jpg" alt="職人による空手着の最終検品の様子" loading="lazy" width="500" height="350">
+                    </div>
+                    <div class="feature-item__content">
+                        <h3 class="feature-item__title">信頼できる、確かなつくり</h3>
+                        <p>厳しい品質基準を設け、国内で最終検品を実施。縫製の公差を最小限に抑え、一着一着に責任を持っています。安心の品質保証で、あなたの空手ライフを末永くサポートします。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- (3) Products Section -->
+        <section class="products" id="products">
+            <div class="container">
+                <h2 class="section-title">あなたの空手に、最適な一着を</h2>
+                <div class="products__slider">
+                    <div class="product-card">
+                        <h3 class="product-card__name">桜一 <span class="product-card__type">型向け</span></h3>
+                        <img src="assets/images/action_kata.jpg" alt="桜一を着用した選手が美しい型の動作をしている" class="product-card__image" loading="lazy" width="400" height="400">
+                        <p class="product-card__description">白さが際立ち、技のキレを生む音鳴りの良さ。静と動が織りなす、型の美学を追求するあなたへ。</p>
+                        <p class="product-card__price">¥18,000 <span class="tax-note">(税込)</span></p>
+                        <div class="product-card__meta">在庫: あり / サイズ: 000〜6号</div>
+                        <a href="#products" class="button button--primary">桜一を選ぶ</a>
+                    </div>
+                    <div class="product-card">
+                        <h3 class="product-card__name">富士 <span class="product-card__type">黒帯</span></h3>
+                        <img src="assets/images/product_obi.jpg" alt="桐箱に美しく収められた富士桜の黒帯" class="product-card__image" loading="lazy" width="400" height="400">
+                        <p class="product-card__description">使い込むほどに味わいを増す、特厚の綿100%。あなたの厳しい稽古の歴史を、その一本に刻み込みます。</p>
+                        <p class="product-card__price">¥8,800 <span class="tax-note">(税込)</span></p>
+                        <div class="product-card__meta">在庫: あり / サイズ: 2号〜8号</div>
+                        <a href="#products" class="button button--primary">富士を選ぶ</a>
+                    </div>
+                </div>
+                 <div class="products__size-helper">
+                    <a href="#size" class="button button--secondary">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" width="20" height="20"><path d="M10 3.75a.75.75 0 01.75.75v1.5h1.5a.75.75 0 010 1.5h-1.5v1.5a.75.75 0 01-1.5 0v-1.5h-1.5a.75.75 0 010-1.5h1.5v-1.5A.75.75 0 0110 3.75zM5.25 5.5a.75.75 0 000 1.5h.25a.75.75 0 000-1.5h-.25zM14.75 5.5a.75.75 0 000 1.5h.25a.75.75 0 000-1.5h-.25zM5.5 13.25a.75.75 0 01.75-.75h8.5a.75.75 0 010 1.5h-8.5a.75.75 0 01-.75-.75zM5 15.25a.75.75 0 00.75.75h8.5a.75.75 0 000-1.5h-8.5a.75.75 0 00-.75.75z"></path></svg>
+                        30秒でわかるサイズ診断
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- (5) Comparison Section -->
+        <section class="comparison" id="comparison">
+            <div class="container">
+                <h2 class="section-title">一般的な空手着との違い</h2>
+                <div class="comparison-table__wrapper">
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>機能</th>
+                                <th>富士桜 (桜一/嵐山)</th>
+                                <th>一般的な同価格帯の空手着</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>生地の重さ</td>
+                                <td>軽量（当社比-15%）</td>
+                                <td>標準</td>
+                            </tr>
+                            <tr>
+                                <td>強度目安</td>
+                                <td>高強度（引裂強度 20%向上）</td>
+                                <td>標準</td>
+                            </tr>
+                            <tr>
+                                <td>色の白さ指数</td>
+                                <td>95+（桜一）</td>
+                                <td>約88-92</td>
+                            </tr>
+                            <tr>
+                                <td>通気性</td>
+                                <td>高い（特殊織り構造）</td>
+                                <td>標準</td>
+                            </tr>
+                            <tr>
+                                <td>乾燥速度</td>
+                                <td>速い（当社比+30%）</td>
+                                <td>標準</td>
+                            </tr>
+                            <tr>
+                                <td>洗濯後収縮率</td>
+                                <td>約2-3%（防縮加工済）</td>
+                                <td>約4-6%</td>
+                            </tr>
+                            <tr>
+                                <td>品質保証</td>
+                                <td>30日満足保証 / サイズ交換無料</td>
+                                <td>初期不良のみ</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        
+
+        <!-- (7) Size & Care Section -->
+        <section class="size" id="size">
+            <div class="container">
+                <h2 class="section-title">サイズ診断 & ケア方法</h2>
+                <p class="section-subtitle">最適な一着で、最高のパフォーマンスを。30秒で推奨サイズが分かります。</p>
+                <div class="size__content">
+                    <div class="size__calculator">
+                        <h3>30秒サイズ診断</h3>
+                        <form id="size-diagnosis-form" class="size-diagnosis-form">
+                            <div class="form-group">
+                                <label for="height">身長 (cm)</label>
+                                <input type="number" id="height" required placeholder="170">
+                            </div>
+                            <div class="form-group">
+                                <label for="weight">体重 (kg)</label>
+                                <input type="number" id="weight" required placeholder="65">
+                            </div>
+                            <div class="form-group">
+                                <label for="fit">好みのフィット感</label>
+                                <select id="fit">
+                                    <option value="standard">標準</option>
+                                    <option value="loose">ゆったりめ</option>
+                                    <option value="tight">タイトめ</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="button button--primary">診断する</button>
+                        </form>
+                        <div id="size-result" class="size-result" aria-live="polite"></div>
+                        <div class="size__full-chart-trigger">
+                            <button type="button" class="button button--secondary" data-modal-trigger="full-size-chart">詳細なサイズ表を見る</button>
+                        </div>
+                    </div>
+                    <div class="size__care">
+                        <h3>お手入れ方法</h3>
+                        <ul>
+                            <li><strong>洗濯:</strong> 30℃以下の水で、中性洗剤を使用し、単独で洗濯してください。漂白剤は使用できません。</li>
+                            <li><strong>乾燥:</strong> 乾燥機の使用は縮みの原因となるため厳禁です。風通しの良い日陰で、形を整えて干してください。</li>
+                            <li><strong>縮み:</strong> 綿素材の特性上、2-3%の縮みが発生します。特に丈方向に縮みやすいです。</li>
+                            <li><strong>交換:</strong> 初回に限り、サイズ交換を無料で承ります（未使用品のみ、返送料はご負担ください）。</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- (8) FAQ Section -->
+        <section class="faq" id="faq">
+            <div class="container">
+                <h2 class="section-title">よくあるご質問</h2>
+                <div class="faq__list">
+                    <details class="faq-item" id="faq-q1">
+                        <summary class="faq-item__question">「型向け」と「組手向け」の違いは何ですか？</summary>
+                        <div class="faq-item__answer">
+                            <p>「桜一（型向け）」は、技が美しく見えるよう、音鳴りの良い少し硬めの生地で、シルエットが綺麗に出るように設計されています。「嵐山（組手向け）」は、動きやすさを重視し、軽量で強度が高く、汗をかいても肌離れが良い生地を採用しています。</p>
+                        </div>
+                    </details>
+                    <details class="faq-item" id="faq-q2">
+                        <summary class="faq-item__question">生地は透けますか？</summary>
+                        <div class="faq-item__answer">
+                            <p>高密度に織られた生地を使用しているため、一般的な空手着と同等かそれ以上に透けにくくなっています。ただし、汗を大量にかいた場合や、下に濃い色の衣類を着用した場合はその限りではありません。</p>
+                        </div>
+                    </details>
+                    <details class="faq-item" id="faq-q3">
+                        <summary class="faq-item__question">洗濯後の縮みはどのくらいですか？</summary>
+                        <div class="faq-item__answer">
+                            <p>防縮加工を施しておりますが、綿製品の特性上、洗濯により2%〜3%程度の縮みが生じます。これは縦方向（着丈・袖丈・ズボン丈）に顕著に現れます。乾燥機の使用は大幅な縮みの原因となりますのでお避けください。詳細はサイズ表とケア方法のセクションをご確認ください。</p>
+                        </div>
+                    </details>
+                    <details class="faq-item" id="faq-q4">
+                        <summary class="faq-item__question">サイズ交換は可能ですか？</summary>
+                        <div class="faq-item__answer">
+                            <p>はい、未使用（試着のみ）で、商品到着後7日以内にご連絡いただければ、初回のサイズ交換は無料で行っております。ただし、返送時の送料はお客様にご負担いただいております。</p>
+                        </div>
+                    </details>
+                    <details class="faq-item" id="faq-q5">
+                        <summary class="faq-item__question">刺繍を入れることはできますか？</summary>
+                        <div class="faq-item__answer">
+                            <p>現在、オンラインストアでは刺繍サービスは準備中です。将来的に対応を予定しておりますので、今しばらくお待ちください。</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- (9) Story Section -->
+        <section class="story" id="story">
+            <div class="container story__container">
+                <h2 class="section-title">富士のように、桜のように</h2>
+                <p>私たちが目指すのは、ただ強いだけの空手着ではありません。<br>
+                霊峰富士の揺るぎない静けさと、風に舞う桜のしなやかな美しさ。<br>
+                相反する二つの美意識を、一着の空手着に込めています。</p>
+                <p>長年培ってきた日本の繊維技術を礎に、武の道を歩むすべての人へ。<br>
+                礼節を重んじ、技を継承していくその精神を、私たちは「富士桜」で支え続けます。</p>
+            </div>
+        </section>
+
+        
+    </main>
+
+    <!-- Sticky CTA Bar -->
+    <div class="sticky-cta" id="sticky-cta">
+        <div class="container sticky-cta__container">
+            <p class="sticky-cta__text">最高のパフォーマンスを、この一着で。</p>
+            <a href="#products" class="button button--primary">今すぐ購入する</a>
+        </div>
+    </div>
+
+    <!-- Modals -->
+    <div class="modal" id="modal-full-size-chart" aria-hidden="true">
+        <div class="modal__overlay" tabindex="-1" data-modal-close></div>
+        <div class="modal__content" role="dialog" aria-modal="true" aria-labelledby="modal-full-size-chart-title">
+            <button class="modal__close" aria-label="閉じる" data-modal-close>&times;</button>
+            <h2 id="modal-full-size-chart-title">詳細サイズ表</h2>
+            <div class="size-chart-wrapper">
+                <img src="assets/images/size_chart.png" alt="身長と体重から推奨サイズを確認できる詳細な早見表" loading="lazy">
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts/main.js" defer></script>
+</body>
+</html>
